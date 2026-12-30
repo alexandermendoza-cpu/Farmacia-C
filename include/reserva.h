@@ -6,8 +6,9 @@
 Reserva* crearReserva(void);
 void agregarReserva(Cliente *cliente, Reserva *nueva);
 Reserva* buscarReserva(Cliente *cliente, int codigo);
-void cancelarReserva(Cliente *cliente, int codigo);
-void concretarReserva(Cliente *cliente, Reserva *reserva);
+int cancelarReserva(Cliente *cliente, int codigo);
+int concretarReserva(Cliente *cliente, Reserva *reserva,
+                     Medicamento *raizMedicamentos, int *siguienteNumeroVenta);
 void mostrarReservas(Cliente *cliente);
 void liberarReservas(Cliente *cliente);
 

@@ -4,8 +4,9 @@
 #include "estructuras.h"
 
 Venta* crearVenta(void);
+DetalleVenta* crearDetalleVenta(Medicamento *med, int cantidad);
 void agregarDetalleVenta(Venta *venta, DetalleVenta *detalle);
-void registrarVenta(Cliente *cliente, Venta *venta);
+int registrarVenta(Cliente *cliente, Venta *venta, Medicamento *raizMedicamentos);
 Venta* consultarVenta(Cliente *raizClientes, int numeroVenta);
 void mostrarVenta(Venta *venta);
 void liberarVenta(Venta *venta);

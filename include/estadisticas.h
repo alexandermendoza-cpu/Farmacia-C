@@ -3,9 +3,9 @@
 
 #include "estructuras.h"
 
-void reporteTop5Medicamentos(Cliente *raizClientes);
-void reporteStockBajo(Medicamento *raizMedicamentos);
-void reporteIngresosPorFecha(Cliente *raizClientes, const char *fechaInicio, const char *fechaFin);
-void reporteLotesCaducadosYProximos(Medicamento *raizMedicamentos);
+int reporteTop5Medicamentos(Cliente *raizClientes);
+int reporteStockBajo(Medicamento *raizMedicamentos);
+int reporteIngresosPorFecha(Cliente *raizClientes, const char *fechaInicio, const char *fechaFin);
+int reporteLotesCaducadosYProximos(Medicamento *raizMedicamentos);
 
 #endif // ESTADISTICAS_H
